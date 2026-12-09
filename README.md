@@ -88,3 +88,7 @@ Private Const OLLAMA_MODEL As String = "llama3"
 Private Const TIMEOUT_SEGUNDOS As Long = 8
 ```
 
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).

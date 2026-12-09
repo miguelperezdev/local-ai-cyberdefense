@@ -89,6 +89,6 @@ Private Const TIMEOUT_SEGUNDOS As Long = 8
 ```
 
 
-## Licencia
+## License
 
-Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
